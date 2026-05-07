@@ -225,23 +225,15 @@
       <a href="https://linkedin.com/in/placeholder" target="_blank">LinkedIn</a>
     </div>
     <script>
-      const isChromium =
-        navigator.userAgentData?.brands?.some((b) => b.brand === "Chromium") ??
-        /Chrome\//.test(navigator.userAgent);
-
-      if (isChromium) {
-        document.body.classList.add("chromium");
-      } else {
-        const root = document.documentElement;
-        const min = 0.005;
-        const max = 0.013;
-        window.addEventListener("scroll", () => {
-          const maxScroll = document.body.scrollHeight - window.innerHeight;
-          const t = maxScroll > 0 ? window.scrollY / maxScroll : 0;
-          const val = min + t * (max - min);
-          root.style.setProperty("--stroke-base", `${val}em`);
-        });
-      }
+      const root = document.documentElement;
+      const min = 0.005;
+      const max = 0.013;
+      window.addEventListener("scroll", () => {
+        const maxScroll = document.body.scrollHeight - window.innerHeight;
+        const t = maxScroll > 0 ? window.scrollY / maxScroll : 0;
+        const val = min + t * (max - min);
+        root.style.setProperty("--stroke-base", `${val}em`);
+      });
     </script>
   </body>
 </html>
