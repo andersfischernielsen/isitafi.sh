@@ -11,6 +11,9 @@
       rel="stylesheet"
     />
     <style>
+      :root {
+        --stroke-base: 0.035em;
+      }
       body {
         margin: 0;
         height: 100vh;
@@ -20,6 +23,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
+        background-color: black;
       }
       .stroke-layer {
         position: absolute;
@@ -40,109 +44,127 @@
         font-size: 14rem;
         position: relative;
         color: #000000;
-        z-index: 18;
+        z-index: 21;
       }
       .s1 {
-        z-index: 17;
+        z-index: 20;
         color: black;
         -webkit-text-stroke-color: #f5f5f5;
-        -webkit-text-stroke-width: 0.12em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 1);
       }
       .s2 {
-        z-index: 16;
+        z-index: 19;
         color: #e5e5e5;
         -webkit-text-stroke-color: #e5e5e5;
-        -webkit-text-stroke-width: 0.28em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 2.36);
       }
       .s3 {
-        z-index: 15;
+        z-index: 18;
         color: #d5d5d5;
         -webkit-text-stroke-color: #d5d5d5;
-        -webkit-text-stroke-width: 0.5em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 4.27);
       }
       .s4 {
-        z-index: 14;
+        z-index: 17;
         color: #c5c5c5;
         -webkit-text-stroke-color: #c5c5c5;
-        -webkit-text-stroke-width: 0.8em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 6.82);
       }
       .s5 {
-        z-index: 13;
+        z-index: 16;
         color: #b5b5b5;
         -webkit-text-stroke-color: #b5b5b5;
-        -webkit-text-stroke-width: 1.2em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 10.18);
       }
       .s6 {
-        z-index: 12;
+        z-index: 15;
         color: #a5a5a5;
         -webkit-text-stroke-color: #a5a5a5;
-        -webkit-text-stroke-width: 1.7em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 14.36);
       }
       .s7 {
-        z-index: 11;
+        z-index: 14;
         color: #959595;
         -webkit-text-stroke-color: #959595;
-        -webkit-text-stroke-width: 2.35em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 19.82);
       }
       .s8 {
-        z-index: 10;
+        z-index: 13;
         color: #858585;
         -webkit-text-stroke-color: #858585;
-        -webkit-text-stroke-width: 3.15em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 26.55);
       }
       .s9 {
-        z-index: 9;
+        z-index: 12;
         color: #757575;
         -webkit-text-stroke-color: #757575;
-        -webkit-text-stroke-width: 4.1em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 34.55);
       }
       .s10 {
-        z-index: 8;
+        z-index: 11;
         color: #656565;
         -webkit-text-stroke-color: #656565;
-        -webkit-text-stroke-width: 5.2em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 43.82);
       }
       .s11 {
-        z-index: 7;
+        z-index: 10;
         color: #555555;
         -webkit-text-stroke-color: #555555;
-        -webkit-text-stroke-width: 6.45em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 54.36);
       }
       .s12 {
-        z-index: 6;
+        z-index: 9;
         color: #454545;
         -webkit-text-stroke-color: #454545;
-        -webkit-text-stroke-width: 7.9em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 66.55);
       }
       .s13 {
-        z-index: 5;
+        z-index: 8;
         color: #353535;
         -webkit-text-stroke-color: #353535;
-        -webkit-text-stroke-width: 9.6em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 80.91);
       }
       .s14 {
-        z-index: 4;
+        z-index: 7;
         color: #252525;
         -webkit-text-stroke-color: #252525;
-        -webkit-text-stroke-width: 11.6em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 97.73);
       }
       .s15 {
-        z-index: 3;
+        z-index: 6;
         color: #151515;
         -webkit-text-stroke-color: #151515;
-        -webkit-text-stroke-width: 14em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 117.73);
       }
       .s16 {
-        z-index: 2;
+        z-index: 5;
         color: #080808;
         -webkit-text-stroke-color: #080808;
-        -webkit-text-stroke-width: 16.8em;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 141.36);
       }
       .s17 {
+        z-index: 4;
+        color: #030303;
+        -webkit-text-stroke-color: #030303;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 168.18);
+      }
+      .s18 {
+        z-index: 3;
+        color: #010101;
+        -webkit-text-stroke-color: #010101;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 190.91);
+      }
+      .s19 {
+        z-index: 2;
+        color: #000000;
+        -webkit-text-stroke-color: #000000;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 209.09);
+      }
+      .s20 {
         z-index: 1;
-        color: #020202;
-        -webkit-text-stroke-color: #020202;
-        -webkit-text-stroke-width: 20em;
+        color: #000000;
+        -webkit-text-stroke-color: #000000;
+        -webkit-text-stroke-width: calc(var(--stroke-base) * 227.27);
       }
       .links-box {
         position: fixed;
@@ -168,6 +190,9 @@
     </style>
   </head>
   <body>
+    <div class="s20 stroke-layer"></div>
+    <div class="s19 stroke-layer"></div>
+    <div class="s18 stroke-layer"></div>
     <div class="s17 stroke-layer"></div>
     <div class="s16 stroke-layer"></div>
     <div class="s15 stroke-layer"></div>
@@ -185,5 +210,9 @@
     <div class="s3 stroke-layer"></div>
     <div class="s2 stroke-layer"></div>
     <div class="s1 stroke-layer"></div>
+    <div class="links-box">
+      <a href="https://github.com/placeholder" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/placeholder" target="_blank">LinkedIn</a>
+    </div>
   </body>
 </html>
