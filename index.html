@@ -37,22 +37,20 @@
       .stroke-layer::after {
         content: "ISITAFI.SH";
       }
-      h1 {
-        margin: 0;
-        font-size: 14rem;
+      .chromium-warning {
+        display: none;
         position: fixed;
-        inset: 0;
-        display: none;
-        align-items: center;
-        justify-content: center;
-        color: #f5f5f5;
-        z-index: 21;
+        top: 16px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: rgba(255, 255, 255, 0.4);
+        font-family: system-ui, sans-serif;
+        font-size: 12px;
+        z-index: 100;
+        white-space: nowrap;
       }
-      body.chromium h1 {
-        display: flex;
-      }
-      body.chromium .stroke-layer {
-        display: none;
+      body.chromium .chromium-warning {
+        display: block;
       }
       .s1 {
         z-index: 20;
@@ -176,6 +174,7 @@
       }
       .links-box {
         position: fixed;
+        border: solid 1px #444444;
         bottom: 32px;
         left: 50%;
         transform: translateX(-50%);
@@ -219,12 +218,26 @@
     <div class="s2 stroke-layer"></div>
     <div class="s1 stroke-layer"></div>
     <div class="s1 stroke-layer"></div>
-    <h1>ISITAFI.SH</h1>
+    <p class="chromium-warning">
+      This might not render properly in Chromium-based browsers
+    </p>
     <div class="links-box">
-      <a href="https://github.com/placeholder" target="_blank">GitHub</a>
-      <a href="https://linkedin.com/in/placeholder" target="_blank">LinkedIn</a>
+      <a href="https://github.com/andersfischernielsen" target="_blank"
+        >GitHub</a
+      >
+      <a href="https://linkedin.com/in/anders-fischer-nielsen" target="_blank"
+        >LinkedIn</a
+      >
     </div>
     <script>
+      const brands = navigator.userAgentData?.brands ?? [];
+      const isChromium =
+        brands.length > 0
+          ? brands.some((b) => b.brand === "Chromium")
+          : /Chrome\//.test(navigator.userAgent);
+
+      if (isChromium) document.body.classList.add("chromium");
+
       const root = document.documentElement;
       const min = 0.005;
       const max = 0.013;
