@@ -31,8 +31,22 @@
         align-items: center;
         justify-content: center;
         font-size: 14rem;
+        padding: 0 16px;
+        overflow: hidden;
         paint-order: stroke fill;
         pointer-events: none;
+      }
+      @media (max-width: 1024px) {
+        .stroke-layer { font-size: 8rem; }
+      }
+      @media (max-width: 640px) {
+        .stroke-layer { font-size: 5rem; }
+      }
+      @media (max-width: 400px) {
+        .stroke-layer { font-size: 3rem; }
+      }
+      @media (max-width: 375px) {
+        .stroke-layer { font-size: 2.75rem; }
       }
       .stroke-layer::after {
         content: "ISITAFI.SH";
